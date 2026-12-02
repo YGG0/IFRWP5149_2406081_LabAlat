@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="P07_2406081_LAB_sequence_peminjaman_v01" name="P07_2406081_LAB_sequence_peminjaman_v01">
-        <mxGraphModel dx="283" dy="469" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1130" pageHeight="1026" math="0" shadow="0">
+        <mxGraphModel dx="1186" dy="657" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1130" pageHeight="1026" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -82,22 +82,16 @@
                 <mxCell id="c23" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#e6ebf7;strokeColor=#3a5ca8;fontSize=11;fontStyle=1;" value=":Peralatan" vertex="1">
                     <mxGeometry height="34" width="132" x="914" y="78" as="geometry"/>
                 </mxCell>
-                <mxCell id="c24" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;dashed=1;" value="">
+                <mxCell id="c24" edge="1" parent="1" source="c25" style="edgeStyle=none;rounded=0;html=1;endArrow=none;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="980" y="112" as="sourcePoint"/>
                         <mxPoint x="980" y="996" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="c25" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
-                    <mxGeometry height="30" width="12" x="974" y="228" as="geometry"/>
-                </mxCell>
-                <mxCell id="c26" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
-                    <mxGeometry height="24" width="12" x="430" y="474" as="geometry"/>
-                </mxCell>
                 <mxCell id="c28" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
                     <mxGeometry height="780" width="12" x="424" y="154" as="geometry"/>
                 </mxCell>
-                <mxCell id="c29" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c29" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="130" y="158" as="sourcePoint"/>
                         <mxPoint x="424" y="158" as="targetPoint"/>
@@ -106,7 +100,7 @@
                 <mxCell id="c30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="1. memilih peralatan yang akan dipinjam" vertex="1">
                     <mxGeometry height="12" width="286" x="134" y="142" as="geometry"/>
                 </mxCell>
-                <mxCell id="c31" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c31" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="436" y="230" as="sourcePoint"/>
                         <mxPoint x="974" y="230" as="targetPoint"/>
@@ -115,13 +109,7 @@
                 <mxCell id="c32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="2. periksaKetersediaan()" vertex="1">
                     <mxGeometry height="12" width="530" x="440" y="214" as="geometry"/>
                 </mxCell>
-                <mxCell id="c33" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;dashed=1;" value="">
-                    <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="974" y="256" as="sourcePoint"/>
-                        <mxPoint x="436" y="256" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="c35" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c35" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="424" y="380" as="sourcePoint"/>
                         <mxPoint x="130" y="380" as="targetPoint"/>
@@ -139,20 +127,20 @@
                 <mxCell id="c38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="3. mengisi tanggal pinjam, tanggal rencana&lt;br&gt;kembali, dan keperluan peminjaman" vertex="1">
                     <mxGeometry height="24" width="286" x="134" y="416" as="geometry"/>
                 </mxCell>
-                <mxCell id="c39" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c39" edge="1" parent="1" style="edgeStyle=none;rounded=1;html=1;endArrow=block;endFill=1;curved=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
-                            <mxPoint x="480" y="476"/>
-                            <mxPoint x="480" y="496"/>
+                            <mxPoint x="474" y="468"/>
+                            <mxPoint x="474" y="488"/>
                         </Array>
-                        <mxPoint x="442" y="476" as="sourcePoint"/>
-                        <mxPoint x="442" y="496" as="targetPoint"/>
+                        <mxPoint x="436" y="468" as="sourcePoint"/>
+                        <mxPoint x="436" y="488" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="c40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;spacing=0;" value="4. memeriksa kelengkapan isian" vertex="1">
-                    <mxGeometry height="16" width="260" x="486" y="468" as="geometry"/>
+                    <mxGeometry height="16" width="260" x="480" y="468" as="geometry"/>
                 </mxCell>
-                <mxCell id="c41" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c41" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="424" y="560" as="sourcePoint"/>
                         <mxPoint x="130" y="560" as="targetPoint"/>
@@ -161,7 +149,7 @@
                 <mxCell id="c42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="5. menampilkan ringkasan pengajuan" vertex="1">
                     <mxGeometry height="12" width="286" x="134" y="544" as="geometry"/>
                 </mxCell>
-                <mxCell id="c43" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c43" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="424" y="634" as="sourcePoint"/>
                         <mxPoint x="130" y="634" as="targetPoint"/>
@@ -170,7 +158,7 @@
                 <mxCell id="c44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="menampilkan pesan isian belum lengkap;&lt;br&gt;peminjam diminta melengkapi isian" vertex="1">
                     <mxGeometry height="24" width="286" x="134" y="606" as="geometry"/>
                 </mxCell>
-                <mxCell id="c45" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c45" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="130" y="686" as="sourcePoint"/>
                         <mxPoint x="424" y="686" as="targetPoint"/>
@@ -179,7 +167,7 @@
                 <mxCell id="c46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="6. mengirim pengajuan" vertex="1">
                     <mxGeometry height="12" width="286" x="134" y="670" as="geometry"/>
                 </mxCell>
-                <mxCell id="c47" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c47" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="436" y="736" as="sourcePoint"/>
                         <mxPoint x="714" y="736" as="targetPoint"/>
@@ -188,7 +176,7 @@
                 <mxCell id="c48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="7. ajukan(): menyimpan pengajuan dengan&lt;br&gt;status Menunggu Keputusan" vertex="1">
                     <mxGeometry height="24" width="270" x="440" y="708" as="geometry"/>
                 </mxCell>
-                <mxCell id="c51" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c51" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="424" y="794" as="sourcePoint"/>
                         <mxPoint x="130" y="794" as="targetPoint"/>
@@ -206,7 +194,7 @@
                 <mxCell id="c54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;spacing=0;" value="9. memilih cetak bukti pengajuan (khusus&lt;br&gt;Mahasiswa, extend LAB-UC05)" vertex="1">
                     <mxGeometry height="24" width="286" x="134" y="846" as="geometry"/>
                 </mxCell>
-                <mxCell id="c55" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;" value="">
+                <mxCell id="c55" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="424" y="924" as="sourcePoint"/>
                         <mxPoint x="130" y="924" as="targetPoint"/>
@@ -223,6 +211,15 @@
                 </mxCell>
                 <mxCell id="c27" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
                     <mxGeometry height="30" width="12" x="714" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="XDmDPfKHZDwFTQX4Isz5-1" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;dashed=1;" target="c25" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="980" y="112" as="sourcePoint"/>
+                        <mxPoint x="980" y="996" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c25" parent="1" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="30" width="12" x="974" y="214" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
